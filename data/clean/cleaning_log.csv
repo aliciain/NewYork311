@@ -1,0 +1,8 @@
+step,rows_before,rows_after,note
+load raw,3655759,3655759,9 columns
+drop exact duplicate rows,3655759,3655759,
+drop repeated unique_key,3655759,3655759,
+standardize text,3655759,3655759,"2,608 'UNSPECIFIED' boroughs set to missing"
+drop rows with unparseable created_date,3655759,3655759,0 removed
+compute resolution_hours,3655759,3655759,"54,248 still open, 916 closed before created"
+flag extreme resolution times,3655759,3655759,"above 99.9th percentile (10,038 hours): 3,601 rows"

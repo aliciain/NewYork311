@@ -2,3 +2,8 @@ data/raw_monthly/
 data/raw_monthly_TEST/
 data_raw_311_2025.csv
 NY311_Analysis.pbix
+.idea/
+.venv/
+__pycache__/
+data/311.db
+data/clean/311_clean_*.csv
